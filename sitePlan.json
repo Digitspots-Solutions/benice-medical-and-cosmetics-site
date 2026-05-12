@@ -1,0 +1,56 @@
+{
+  "businessName": "Benice Medical and Cosmetics",
+  "industry": "Pharmaceutical Retail & Cosmetics",
+  "tone": "Professional, Trustworthy, Caring",
+  "tagline": "Your Trusted Partner in Health and Beauty",
+  "sections": [
+    {
+      "id": "hero",
+      "name": "Hero Section",
+      "copy": "Welcome to Benice Medical and Cosmetics\n\nYour Trusted Partner in Health and Beauty\n\nQuality pharmaceutical products and premium cosmetics for the entire family. Serving Nsukka with professional care and genuine products you can trust.\n\nVisit Us Today | Call: 0703 631 2646",
+      "imagePrompt": "Modern Nigerian pharmacy interior with well-organized shelves displaying medical products and cosmetics, bright clean lighting, professional pharmacist in white coat attending to customer, warm welcoming atmosphere, photorealistic, high quality",
+      "layout": "centered"
+    },
+    {
+      "id": "about",
+      "name": "About Us",
+      "copy": "About Benice Medical and Cosmetics\n\nLocated at 48 Orba Road, Nsukka, Benice Medical and Cosmetics is your trusted neighborhood pharmacy and cosmetics store. We are committed to providing the Nsukka community with access to genuine pharmaceutical products, quality cosmetics, and professional healthcare advice.\n\nOur team of experienced pharmacists and beauty consultants are dedicated to helping you make informed decisions about your health and beauty needs. We stock a wide range of prescription medications, over-the-counter drugs, medical equipment, skincare products, and premium cosmetics from trusted brands.\n\nAt Benice, we believe that good health and confidence go hand in hand. Whether you need medical advice, prescription services, or beauty consultation, we're here to serve you with professionalism and care.",
+      "imagePrompt": "Exterior view of a modern pharmacy storefront in Nsukka, Nigeria, with clear signage, clean glass windows displaying products, customers entering and leaving, daytime natural lighting, typical Nigerian street scene, photorealistic",
+      "layout": "split"
+    },
+    {
+      "id": "services",
+      "name": "Our Services",
+      "copy": "What We Offer\n\nPharmaceutical Services\nPrescription dispensing, medication counseling, drug information, and pharmaceutical care by licensed pharmacists.\n\nMedical Supplies\nBlood pressure monitors, glucose meters, thermometers, first aid supplies, and other essential medical equipment.\n\nCosmetics & Skincare\nPremium skincare products, makeup, fragrances, hair care, and beauty accessories from trusted international and local brands.\n\nHealth Consultations\nFree blood pressure checks, medication reviews, and professional health advice from our experienced pharmacists.\n\nBaby & Mother Care\nInfant formula, diapers, baby care products, prenatal vitamins, and maternal health supplies.\n\nWellness Products\nVitamins, supplements, herbal products, and nutritional support for optimal health and wellness.",
+      "imagePrompt": "Grid layout showcasing various pharmacy services: pharmacist consulting with patient, shelves with organized medications, cosmetics display section, medical equipment like blood pressure monitor, baby care products, all in a clean modern Nigerian pharmacy setting, photorealistic",
+      "layout": "grid"
+    },
+    {
+      "id": "products",
+      "name": "Product Categories",
+      "copy": "Quality Products You Can Trust\n\nPrescription Medications\nGenuine prescription drugs from verified manufacturers, properly stored and handled by licensed professionals.\n\nOver-The-Counter Medicines\nPain relief, cold and flu remedies, digestive health, vitamins, and everyday healthcare essentials.\n\nSkincare & Beauty\nFacial care, body lotions, anti-aging products, sunscreens, and specialized skincare treatments.\n\nMakeup & Cosmetics\nFoundations, lipsticks, eye makeup, nail care, and beauty tools from premium brands.\n\nPersonal Care\nOral care, hair care products, bathing essentials, deodorants, and personal hygiene items.\n\nWe stock only authentic products from verified suppliers and manufacturers.",
+      "imagePrompt": "Well-lit pharmacy shelves organized by category showing colorful product packaging, cosmetics section with testers and displays, medical products in secure cabinets, Nigerian pharmacy setting, professional product photography style, photorealistic",
+      "layout": "cards"
+    },
+    {
+      "id": "why-choose-us",
+      "name": "Why Choose Us",
+      "copy": "Why Choose Benice Medical and Cosmetics?\n\nGenuine Products Only\nWe source all our pharmaceutical and cosmetic products from verified manufacturers and authorized distributors. Your safety is our priority.\n\nExperienced Professionals\nOur team of licensed pharmacists and trained beauty consultants provide expert advice and personalized service.\n\nConvenient Location\nEasily accessible at 48 Orba Road, Nsukka, with ample space and comfortable shopping environment.\n\nAffordable Prices\nCompetitive pricing on all products without compromising on quality. We offer value for money.\n\nCommunity Trust\nProudly serving the Nsukka community with integrity, professionalism, and genuine care for over the years.",
+      "imagePrompt": "Happy Nigerian customers shopping in a modern pharmacy, pharmacist smiling while serving customer at counter, clean organized store interior, satisfied customer holding shopping bag, warm professional atmosphere, photorealistic",
+      "layout": "cards"
+    },
+    {
+      "id": "contact",
+      "name": "Visit Us Today",
+      "copy": "Get In Touch\n\nVisit our store for all your medical and cosmetic needs. Our friendly staff are ready to assist you.\n\nBenice Medical and Cosmetics\n48 Orba Road, Nsukka\nEnugu State, Nigeria\n\nPhone: 0703 631 2646\n\nOpening Hours:\nMonday - Saturday: 8:00 AM - 8:00 PM\nSunday: 10:00 AM - 6:00 PM\n\nFor urgent inquiries, call us or send a WhatsApp message. We're here to serve you.",
+      "imagePrompt": "Map pin location on Nigerian map focused on Nsukka area, storefront exterior at 48 Orba Road, pharmacy signage visible, mobile phone showing contact details and WhatsApp interface, professional business contact imagery, photorealistic",
+      "layout": "split"
+    }
+  ],
+  "contact": {
+    "phone": "0703 631 2646",
+    "email": "info@benicemedical.ng",
+    "address": "48 Orba Road, Nsukka, Enugu State, Nigeria",
+    "whatsapp": "https://wa.me/2347036312646"
+  }
+}
